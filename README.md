@@ -6,6 +6,10 @@ The goal of this repo is to help everyone learn the breadth and the depth of AWS
 
 <details> <summary><strong> 0. System Design & Architecture</strong></summary>
 
+**Acronyms**:  
+- CDN – Content Delivery Network  
+- CI/CD – Continous Integration / Continous Development & Deployment  
+
 ## A. What is System Design?
 System design is the process of defining the architecture, components, modules, interfaces, and data for a system to satisfy specified requirements. It involves both high-level design (system architecture) and low-level design (detailed design).
 
@@ -107,7 +111,19 @@ System design is the process of defining the architecture, components, modules, 
 - VPC – Virtual Private Cloud  
 - AZ – Availability Zone  
 - NAT – Network Address Translation  
-- NACL – Network Access Control List  
+- NACL – Network Access Control List
+- CIDR - Classless Inter-Domain Routing
+- DNS - Domain Name System
+- IPv4/IPv6 - Internet Protocol version 4 / version 6
+  
+**Load Blancing & Traffic Routing**
+- OSI - Open Systems Interconnection (Model)
+- L4 - Layer 4 (Transport Layer in OSI Model)
+- L7 - Layer 7 (Application Layer in OSI Model)
+- ALB - Application Load Balancer
+- NLB - Network Load Balancer
+- CDN - Content Delivery Network
+- NGINX - Engine X (pronounced 'Engine X', reverse proxy server)
 
 ## A. Introduction to Networking
 Networking refers to the practice of connecting computers and devices together to share resources and communicate. In cloud computing, networking is foundational for designing scalable, secure, and high-performance systems.
@@ -190,6 +206,14 @@ Networking refers to the practice of connecting computers and devices together t
 
 ---
 
+## K. Troubleshooting Tools
+- ping - Packet Internet Groper
+- nslookup - Name Server Lookup
+- dig - Domain Information Groper
+- tcpdump - TCP Packet Dump
+- netstat - Network Statistics
+- ss - Socket Statistics
+
 
 </details>
 
@@ -202,7 +226,12 @@ Networking refers to the practice of connecting computers and devices together t
 - S3 – Simple Storage Service  
 - EBS – Elastic Block Store  
 - EFS – Elastic File System  
-- CDN – Content Delivery Network  
+- CDN – Content Delivery Network
+- SAN - Storage Area Network
+- NAS - Network Attached Storage
+- DAS - Direct Attached Storage
+- RAID - Redundant Array of Independent Disks
+- TTL - Time to Live (used in caching and DNS)
 
 ## A. Introduction
 Storage and content delivery are essential cloud services that enable efficient data access, file storage, and distribution to users globally.
@@ -275,7 +304,16 @@ Storage and content delivery are essential cloud services that enable efficient 
 
 ---
 
-## J. Interview Tips
+## J. RAID (Redundant Array of Independent Disks)
+  - Common RAID levels:
+  -   RAID 0 - Striping, no redundancy, high speed
+  -   RAID 1 - Mirrorning, high redundancy, low capacity
+  -   RAID 5 - Striping with parity, balance of speed + redundancy
+  -   RAID 10 - Mirroring + striping, high performance and redundancy
+
+
+---
+## K. Interview Tips
 - Compare S3 vs. EBS vs. EFS
 - Know storage class trade-offs and pricing
 - Be prepared to draw CDN flows with CloudFront
@@ -287,12 +325,27 @@ Storage and content delivery are essential cloud services that enable efficient 
 
 ---
 
-<details> <summary><strong> 3. Compute </strong></summary>
+<details> <summary><strong> 3. Compute (Linux, Windows, Serverless, VMs, Containers) </strong></summary>
 
 **Acronyms**:  
 - EC2 – Elastic Compute Cloud  
 - ASG – Auto Scaling Group  
-- ECS – Elastic Container Service  
+- ECS – Elastic Container Service
+- VM - Virtual Machine
+- K8s - Kubernetes
+- CPU - Central Processing Unit
+- OOM - Out Of Memory (error)
+- /proc - Process Information Virtual Filesystem in Linux
+- AWS - Amazon Web Services
+- EBS - Elastic Block Storage
+- AMI - Amazon Machine Image
+- EKS - Elastic Kubernetes Service
+- Fargate - AWS serverless container compute engine
+- Lambda - AWS serverless compute service
+- TTL - Time to Live
+- VPC - Virtual Private Cloud
+- GC - Garbage Collection
+- SAR - System Activity Report (Linux tool)
   
 ## A. Introduction to Compute
 Compute services in cloud computing allow you to run applications, containers, and functions without needing to manage physical servers. You can choose from various options based on scalability, pricing, and control requirements.
@@ -378,7 +431,22 @@ Compute services in cloud computing allow you to run applications, containers, a
 
 ## **Acronyms**:  
 - RDS – Relational Database Service  
-- NoSQL – Not Only SQL  
+- NoSQL – Not Only SQL
+- RDBMS - Relational Database Management System
+- SQL - Structured Query Language
+- ACID - Atomicity, Consistency, Isolation, Durability
+- BASE - Basically Available, Soft State, Eventually Consistent
+- CAP - Consistency, Availability, Partition Tolerance
+- OLAP - Online Analytical Processing
+- OLTP - Online Transaction Processing
+- HA - High Availability
+- DR - Disaster Recovery
+- RPO - Recovery Point Objective
+- RTO - Recovery Time Objective
+- ETL - Extract, Transform, Load
+- CDC - Change Data Capture
+- SQL Hints - Optimization suggestions provided in SQL statements
+- PID - Process Identifier
 
 ## A. Introduction
 Databases and caching are critical components for storing, retrieving, and accelerating access to data in cloud applications. Choosing the right type and design can greatly impact performance, scalability, and cost.
@@ -542,7 +610,10 @@ CI/CD and DevOps practices are essential for modern software development and dep
 
 ## **Acronyms**:  
 - ETL – Extract, Transform, Load  
-- DMS – Database Migration Service  
+- DMS – Database Migration Service
+- YAML - YAML Ain't Markup Language
+- IaC - Infrastructure as Code
+- VCS - Version Control System
 
 ## A. Introduction
 ETL refers to the data integration process where data is extracted from source systems, transformed into the required format, and loaded into a target system such as a data warehouse or lake.
@@ -623,7 +694,18 @@ ETL refers to the data integration process where data is extracted from source s
 
 ## **Acronyms**:  
 - EMR – Elastic MapReduce  
-- KDA – Kinesis Data Analytics  
+- KDA – Kinesis Data Analytics
+- HDFS - Hadoop Distributed File System
+- YARN - Yet Another Resource Negotiator (resource manager in Hadoop)
+- Hive - Data warehouse infrastructure built on Hadoop
+- Impala - Massively parallel processing SQL engine for Hadoop
+- ELK Stack - Elasticsearch, Logstash, Kibana
+- BI - Business Intelligence
+- DWH - Data Warehouse
+- ML - Machine Learning
+- Spark - Apache Spark (big data processing framework)
+- Kinesis - AWS streaming data platform
+- Kafka - Distributed event streaming platform
   
 ## A. Introduction
 Big data and analytics involve collecting, processing, analyzing, and visualizing massive volumes of structured and unstructured data to derive insights and support decision-making.
@@ -709,7 +791,22 @@ Big data and analytics involve collecting, processing, analyzing, and visualizin
 
  ## **Acronyms**:  
 - IAM – Identity and Access Management  
-- KMS – Key Management Service  
+- KMS – Key Management Service
+- SG - Security Group - Stateful firewall for EC2, Lambda, RDS
+- NACL - Network ACL - Stateless, subnet-level firewall
+- WAF - Web Application Firewall - Protects HTTP apps from common exploits (SQLi, XSS)
+- TLS/SSL - Transport Layer Security / Secure Socket Layer
+- SSO - Single Sign-On
+- SAML - Security Assertion Markup Language
+- OIDC - OpenID Connect
+- KMS - Key Management Service
+- HSM - Hardware Security Module
+- STS - Security Token Service
+- WAF - Web Application Firewall
+- DDOS - Distributed Denial of Service
+- SIEM - Security Information and Event Management
+- CMK - Customer Master Key
+- FIPS - Federal Information Processing Standards
 
 ## A. Introduction
 Security and administration in the cloud focus on protecting data, managing user access, and ensuring compliance through identity, monitoring, and governance practices.
@@ -797,7 +894,10 @@ Security and administration in the cloud focus on protecting data, managing user
 
 **Acronyms**:  
 - SNS – Simple Notification Service  
-- X-Ray – AWS distributed tracing tool 
+- X-Ray – AWS distributed tracing tool
+- SQS - Simple Queue Service
+- SIEM - Security Information and Event Management
+- VPC - Virtual Private Cloud
 
 ## A. Introduction
 Monitoring and troubleshooting ensure the health, availability, and performance of cloud infrastructure and applications. Effective observability helps teams detect, diagnose, and resolve issues quickly.
@@ -879,6 +979,10 @@ Monitoring and troubleshooting ensure the health, availability, and performance 
 ##  **Acronyms**:  
 - RI – Reserved Instance  
 - CUR – Cost and Usage Report
+- FinOps - Financial Operations
+- SCP - Service Control Policy
+- ASG - Auto Scaling Group
+- GPU - Graphics Processing Unit
 
 ## A. Introduction
 FinOps (Financial Operations) and cost optimization help organizations manage cloud spend effectively while maintaining performance, scalability, and flexibility.
