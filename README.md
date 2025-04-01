@@ -1,6 +1,6 @@
 # AWS Cloud Developer Guide
 
-The goal of this repo is to master both the breadth and depth of AWS cloud infrastructure, architecture, systems troubleshooting, networking, storage, security, compute, databases, and big data/analytics concepts — all framed with real-world problem-solving and leadership-style scenarios
+The goal of this repo is to help everyone learn the breadth and the depth of AWS cloud infrastructure, architecture, systems troubleshooting, networking, storage, security, compute, databases, and big data/analytics concepts — all framed with real-world problem-solving and leadership-style scenarios
 
 ---
 
